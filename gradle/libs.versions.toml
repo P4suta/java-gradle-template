@@ -19,5 +19,5 @@ junit-platform-launcher = { module = "org.junit.platform:junit-platform-launcher
 archunit-junit5 = { module = "com.tngtech.archunit:archunit-junit5", version.ref = "archunit" }
 
 [plugins]
-spotbugs = { id = "com.github.spotbugs", version = "6.5.13" }
+spotbugs = { id = "com.github.spotbugs", version = "6.5.15" }
 errorprone = { id = "net.ltgt.errorprone", version = "5.2.0" }
