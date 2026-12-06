@@ -2,7 +2,7 @@
 # Minimal runtime image for the App: build the jar, then run it on a distroless JRE.
 
 # ---- build: produce the runnable jar ----
-FROM gradle:9.9.2-jdk21@sha256:f8c4f7de6ec4f367cbf7fc46db08129ea6a6e9487995bb705c61fbc20f3bc545 AS build
+FROM gradle:9.9.3-jdk21@sha256:6ff88c00498d0330eb2b2c23087cbcff90b12a2c5ac07c80ad55c1fe4de0d36a AS build
 WORKDIR /app
 COPY . .
 RUN gradle --no-daemon --console=plain clean jar
